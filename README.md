@@ -1,8 +1,11 @@
 # Swedish Coordinate Conversions
 
 Convert coordinates between WGS 84, SWEREF 99 (TM and the twelve local zones)
-and RT 90, one point at a time on a map or a whole pasted list at once, and see
-whether a point lies in Sweden and in which zones.
+and RT 90, and see whether a point lies in Sweden and in which zones. A point
+is typed in any of the usual notations, pasted as a link to a map, looked for
+by the name of a place or by a street address, or clicked on the map. A whole
+list is typed, pasted or opened from a file (CSV, Excel, GPX, KML, GeoJSON),
+and saved as one of these.
 
 **On the web:** <https://kvotab.se/proj.html>
 
