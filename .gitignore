@@ -4,3 +4,10 @@
 # Python bytecode, produced whenever a test imports a helper as a module
 __pycache__/
 *.pyc
+
+# SKB's code test case for erosion_corrosion/tests (make-local-fixtures.py); not ours to publish
+# JMPReader.jl's test tables for smui/tests/test_jmp.py (fetch-jmp-fixtures.py); not ours
+# The ICRP's own dose coefficients for dose_coefficients/tests (make-local-fixtures.py); not ours to publish
+# Paths to real inventories for canister_inventory/tests (make-local-fixtures.py); client data, not public
+# wrangler's own files for the games' relay and the proxy for addresses (which account they are deployed to); not public
+proj/proxy/.wrangler/
